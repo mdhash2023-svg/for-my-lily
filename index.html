@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For you, my Lily ❤️</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 🔒 Password Screen -->
+<div class="lock-screen" id="lockScreen">
+  <h2>Enter the secret 💖</h2>
+  <input type="password" id="passwordInput" placeholder="Password" />
+  <button onclick="checkPassword()">Unlock</button>
+  <p id="errorText"></p>
+</div>
+
+
+  <!-- 🎵 Background Music -->
+  <audio id="bgMusic" src="music.mp3" loop></audio>
+
+  <!-- 🌹🌸 Background -->
+  <div id="background"></div>
+
+  <!-- ✉️ Envelope -->
+  <div class="envelope" id="envelope">
+    <div class="flap"></div>
+    <div class="letter-paper">
+      <h2>For you, my Lily ❤️</h2>
+      <button onclick="openLetter()">Open Letter</button>
+    </div>
+  </div>
+
+  <!-- 💌 Message -->
+<div class="message" id="message">
+  <p class="type">Happy Birthday, my love ❤️</p>
+
+  <p class="type">
+    Every day with you feels more beautiful than the last. From the moment you came into my life, everything changed — my world became brighter, my heart fuller, and my days happier.
+  </p>
+
+  <p class="type">
+    You bring a kind of joy I never knew before, and loving you feels so natural, so right.
+  </p>
+
+  <p class="type">
+    You are my safe place when I’m tired, my strength when I’m weak, and my smile when life feels heavy. When you’re happy, my heart celebrates with you, and when you’re sad, all I want is to be there and hold you close.
+  </p>
+
+  <p class="type">
+    Life feels complete because of you.
+  </p>
+
+  <p class="type">
+    I feel incredibly lucky to have someone like you, Toto — someone who makes ordinary days special and the future something I truly look forward to.
+  </p>
+
+  <p class="type">
+    I can’t imagine my life without you, and I don’t want to. Thank you for being you, for loving me, and for making my world so colorful.
+  </p>
+
+  <p class="type">
+    Wishing the happiest birthday to the girl who means everything to me. I love you, today and always. 💖
+  </p>
+
+  <h3>Will you always stay with me?</h3>
+
+  <button class="yes" onclick="finalYes()">YES</button>
+  <button class="no" id="noBtn">NO</button>
+</div>
+
+
+  <!-- 💖 Final Screen -->
+  <div class="final-screen" id="finalScreen">
+    <h1>I love you forever ❤️</h1>
+
+    <!-- 💑 OUR PHOTO -->
+    <img src="us.jpg" class="final-photo" id="finalPhoto">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
